@@ -1,0 +1,11 @@
+numpy
+pandas>=2.0
+matplotlib
+scipy
+scikit-learn
+statsmodels>=0.14
+xgboost>=2.0
+joblib
+torch
+chronos-forecasting>=1.5,<2
+pytest
