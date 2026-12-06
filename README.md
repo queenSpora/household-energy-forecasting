@@ -174,6 +174,8 @@ The pipeline:
 
 The SARIMA grid search (147 seasonal models) is the slowest step. Its results are cached in `outputs/metrics/sarima_grid_search.csv`, so later runs skip it; delete that file to repeat the search.
 
+Note for markers: the cached grid-search file is not included, so a full run repeats the SARIMA grid search, which takes about 1 hour on Colab. All results and figures are already shown in the saved notebook. For a fast check that the code runs end to end, use python run_pipeline.py --quick.
+
 ## Outputs
 
 | File | Contents |
